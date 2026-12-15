@@ -1,33 +1,29 @@
 # Hi there, I'm Naren! 👋
 
-### 🌍 Earth & Environmental Sciences Student | 💻 Full-Stack Developer
-*Passionate about Climate Science and Modern Web Technology.*
+### 🌍 Earth & Environmental Sciences @ IISER Bhopal | 🤖 ML for Climate | 🛠️ Research Software
+*Building the tools that put the future land surface into climate models.*
 
 [![](./horizontal-divider-gradiant.md)](#)
 
 ## ⚡ Stats & Contributions
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NarenKarthikBM&show_icons=true&theme=radical&hide_border=true" alt="Naren's Stats" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api?username=NarenKarthikBM&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Naren's Stats" height="150" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NarenKarthikBM&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="150" />
 </div>
-
-<!-- <br /> -->
-
-<!-- <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=NarenKarthikBM&theme=radical&hide_border=true" alt="Streak Stats" />
-</div> -->
 
 [![](./horizontal-divider-gradiant.md)](#)
 
 ## 🚀 About Me
 
-Hello, I am a fourth-year **BS-MS student at IISER Bhopal** with a unique interdisciplinary background. My work focuses on building tangible technological solutions for environmental challenges. I am interested in **Climate Sciences** especially using Deep Learning techniques in modelling and forecasting, while maintaining a strong skillset developing **Full-Stack Applications** with Next.js, Django and React Native.
+I'm a final-year **BS-MS student in Earth & Environmental Sciences at IISER Bhopal**, applying for PhDs in climate science and AI for weather and climate.
+My MS thesis builds **100 m future land-use maps for 124 Indian cities** under four SSP–RCP scenarios (2050 and 2085), made as input for city-scale **WRF** climate simulations.
+I also spent several years shipping production software, so I care about research code that is tested, reproducible and easy to install.
 
-- 🔭 I’m currently working on **CDO-Flow**, a workflow orchestration CLI tool and **Clubcaddy** mobile app.
-- 🌱 I’m currently learning **ML/DL in climate sciences**.
-- 💬 Ask me about **Next.js, Django, Climate Data Operators (CDO) and AWS**.
-- 📫 How to reach me: [naren22@iiserb.ac.in](mailto:naren22@iiserb.ac.in) or [narenkarthikbm@narenwebworks.in](mailto:narenkarthikbm@narenwebworks.in)
+- 🔭 Currently working on: my **MS thesis** with **[landuse-projector](https://github.com/NarenKarthikBM/landuse-projector)**, and **ClimXtract**, a viewer for downscaled CMIP6 precipitation over India.
+- 🌱 Next up: deep-learning land-use projectors and ML emulators for climate.
+- 💬 Ask me about: **land-use modelling (PLUS/FLUS), CDO, xarray, Django, Next.js and AWS**.
+- 📫 Reach me: [naren22@iiserb.ac.in](mailto:naren22@iiserb.ac.in) · [narenkarthikbm@gmail.com](mailto:narenkarthikbm@gmail.com) · [LinkedIn](https://linkedin.com/in/narenkarthikbm)
 
 [![](./horizontal-divider-gradiant.md)](#)
 
@@ -35,43 +31,59 @@ Hello, I am a fourth-year **BS-MS student at IISER Bhopal** with a unique interd
 
 | Domain | Skills & Tools |
 | :--- | :--- |
-| **Full-Stack Dev** | **JavaScript** (Next.js, Node.js, React Native), **Python** (Django, Flask, FastAPI) |
-| **Cloud & DevOps** | **AWS** (Lambda, RDS, Amplify, EC2), PostgreSQL, Vercel, CI/CD |
-| **Climate Analysis** | **CDO** (Climate Data Operators), **Python**, Xarray, NumPy, Pandas |
-| **Geospatial & GIS** | QGIS, Leaflet, GeoPandas, Matplotlib |
+| **Climate & EO Data** | **CDO**, **xarray**, NetCDF, CMIP6, ERA5 / Copernicus CDS, LUH2, Landsat |
+| **ML & Modelling** | **scikit-learn** (RF, gradient boosting, neural nets), cellular-automaton land-change models, sensitivity analysis |
+| **Geospatial & GIS** | **rasterio**, GeoPandas, PostGIS, TiTiler, QGIS, Leaflet |
+| **Research Software** | **Python packaging & PyPI**, pytest, GitHub Actions CI, Docker, Numba |
+| **Full-Stack & Cloud** | **Python** (Django, FastAPI), **TypeScript** (Next.js, React, React Native), **AWS** (Lambda, RDS, Amplify, EC2), PostgreSQL |
 
 [![](./horizontal-divider-gradiant.md)](#)
 
-## 💻 Currently Working on
+## 🔬 Research Software
+
+### 🗺️ [landuse-projector](https://github.com/NarenKarthikBM/landuse-projector) (`lup`) | *Author*
+[![PyPI](https://img.shields.io/pypi/v/landuse-projector?color=e94560)](https://pypi.org/project/landuse-projector/) ![License](https://img.shields.io/badge/license-BSD--3-blue)
+
+The PLUS and FLUS land-use change models rewritten in Python, with swappable ML potential (random forest, gradient boosting, ANN) and cellular-automaton allocation.
+- **Impact:** runs the land-use projections in my thesis; the original tools are closed Windows programs.
+- **Tech:** Python, NumPy, Numba, rasterio, scikit-learn. Seed-reproducible runs, provenance records, FoM/Kappa validation.
 
 ### 🐍 [python-cdo-wrapper](https://github.com/NarenKarthikBM/python-cdo-wrapper) | *Author*
-A modern Python wrapper for Climate Data Operators (CDO) capable of building complex pipelines with query chaining and seamless Xarray integration.
-- **Impact:** Open-source python library for elegant and efficient use of CDO in python saving time for climate scientists.
-- **Tech:** Python, CDO, Xarray.
+[![PyPI](https://img.shields.io/pypi/v/python-cdo-wrapper?color=e94560)](https://pypi.org/project/python-cdo-wrapper/) ![License](https://img.shields.io/badge/license-MIT-yellow)
 
-### 🛠️ [cdo-flow](https://github.com/NarenKarthikBM/cdo-flow) | *Author*
-A Python based orchestration toolking built on top of python-cdo-wrapper designed to build reusable CDO workflow.
-- **Impact:** Open-source python library for building modular and reusable CDO pipelines for climate scientists.
-- **Tech:** Python, CDO, Xarray.
+A modern Python wrapper for Climate Data Operators (CDO), with chainable, lazily evaluated queries and xarray integration.
+- **Impact:** lets climate scientists write CDO pipelines in Python instead of long shell commands.
+- **Tech:** Python, CDO, xarray.
 
-### ⛳ **ClubCaddy** | *Founder & Full-Stack Developer*
-Architected a club management solution used by major associations like the **TamilNadu Golf Federation**.
-- **Impact:** Scaled to support thousands of members; digitized booking and tournament management workflows.
-- **Tech:** Django, PostgreSQL, Next.js, AWS (Lambda, RDS).
+### 🔁 [cdo-flow](https://github.com/NarenKarthikBM/cdo-flow) | *Author*
+[![PyPI](https://img.shields.io/pypi/v/cdo-flow?color=e94560)](https://pypi.org/project/cdo-flow/) ![License](https://img.shields.io/badge/license-MIT-yellow)
 
-### 🛒 **VendoLoco** | *Co-Founder & Developer*
-A secure local marketplace for the university community.
-- **Impact:** Enabled hundreds of students to trade campus essentials within a trusted network.
-- **Tech:** Django, PostgreSQL, Next.js, AWS.
+A workflow layer on top of python-cdo-wrapper: write multi-step CDO pipelines in YAML or Python and run them in parallel, with provenance.
+- **Impact:** reusable, version-controlled climate-data workflows instead of bash history.
+- **Tech:** Python, CDO, YAML, Rich TUI.
+
+### 🌧️ [ClimXtract](https://dlhrp.narenwebworks.in/) | *Author (in development)*
+A browser tool for exploring downscaled CMIP6 precipitation projections over India: ensemble means, trends, model and scenario spread, and district/state time series.
+
+### 🛰️ [IndiGIS](https://github.com/NarenKarthikBM/indigis) | *Author*
+A climate-risk and geospatial portal for India that computes ETCCDI extreme indices, GEV return levels and trends at state and district level.
+- **Tech:** Django, PostGIS, TiTiler, React, Docker.
+
+[![](./horizontal-divider-gradiant.md)](#)
+
+## ⛳ Building on the Side
+
+- **ClubCaddy** | *Founder & Lead Engineer* (2022–present): club and tournament-management platform used by the **Tamil Nadu Golf Federation** and the **South Zone Golf Tour** (3,300+ members). Django, PostgreSQL, Next.js, AWS.
+- **VendoLoco** | *Co-founder & Developer* (2024–present): a trusted campus marketplace used by hundreds of IISER Bhopal students.
 
 [![](./horizontal-divider-gradiant.md)](#)
 
 ## 🏆 Awards & Honors
 
-- 🥇 **Winner, ArmaCode 2025**: Built *Planora*, an end-to-end event management software, in a 24-hour hackathon at IISER Bhopal.
-- 🥉 **3rd Place, StatusCode2 (2025)**: Secured third place in the Vultr track at the 36-hour hackathon by IISER Kolkata & IIIT Kalyani.
+- 🥇 **Winner, ArmaCode 2025**: built *Planora*, an end-to-end event-management app, in a 24-hour hackathon at IISER Bhopal.
+- 🥉 **3rd Place, StatusCode2 (2025)**: third place in the Vultr track at the 36-hour hackathon by IISER Kolkata & IIIT Kalyani.
 
 ---
 <div align="center">
-  <i>Last updated: May 2026</i>
+  <i>Last updated: December 2026</i>
 </div>
