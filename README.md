@@ -18,8 +18,8 @@ I've been writing code for over five years, mostly web apps, and lately a lot of
 
 ## 🚀 About Me
 
-Most of my time right now goes into my MS thesis. I'm working out how Indian cities will grow by 2050 and 2085: where new buildings will go, and which farmland and forest they'll replace.
-The output is 100 m maps for 124 cities under four climate scenarios. These maps will go into WRF runs, so climate simulations of these cities stop assuming the city of 2085 looks like the city of 2020.
+Most of my time right now goes into my MS thesis. I'm working out how Indian cities will grow by 2050 and 2090: where new buildings will go, and which farmland and forest they'll replace.
+The output is 100 m maps for 122 cities under four climate scenarios. These maps will go into WRF runs, so climate simulations of these cities stop assuming the city of 2090 looks like the city of 2020.
 The models I needed (PLUS and FLUS) only existed as closed Windows programs, so I rewrote them in Python. That became [landuse-projector](https://github.com/NarenKarthikBM/landuse-projector).
 
 Before climate took over, I mostly built web apps. I started **ClubCaddy** in 2022, and today the Tamil Nadu Golf Federation and the South Zone Golf Tour run their memberships, bookings and tournaments on it.
